@@ -1,0 +1,32 @@
+{
+  "name": "hw4",
+  "version": "1.0.0",
+  "description": "https://petrosh00.github.io/js-HW-4/",
+  "private": true,
+  "homepage": "https://petrosh00.github.io/js-HW-4/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PetroSh00/js-HW-4.git"
+  },
+  "scripts": {
+    "dev": "parcel src/index.html",
+    "build": "parcel build src/index.html --public-url ./ --no-source-maps",
+    "deploy": "gh-pages -d dist",
+    "deploy:build": "npm run build && npm run deploy"
+  },
+  "keywords": [
+    "parcel",
+    "es-modules"
+  ],
+  "author": "Petr",
+  "license": "ISC",
+  "type": "module",
+  "browserslist": [
+    "defaults"
+  ],
+  "devDependencies": {
+    "@parcel/transformer-sass": "^2.16.4",
+    "gh-pages": "^6.3.0",
+    "parcel": "^2.16.4"
+  }
+}

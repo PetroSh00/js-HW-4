@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Міні-додаток на Parcel: конвертер температури з модульною структурою ES Modules"
+    />
+    <title>Конвертер температури · Parcel</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./styles/main.scss" />
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="title">Конвертер температури</h1>
+      <p class="subtitle">
+        Міні-додаток на Parcel з модульною архітектурою (ES Modules:
+        <code>import</code> / <code>export</code>).
+      </p>
+
+      <section class="card">
+        <h2 class="card__title">Конвертація</h2>
+        <form class="controls js-converter">
+          <label class="field">
+            Значення
+            <input
+              class="js-value"
+              type="number"
+              step="any"
+              value="0"
+              required
+            />
+          </label>
+          <label class="field">
+            Зі шкали
+            <select class="js-from"></select>
+          </label>
+          <label class="field">
+            У шкалу
+            <select class="js-to"></select>
+          </label>
+          <button class="button" type="submit">Конвертувати</button>
+        </form>
+        <p class="result js-result" aria-live="polite">
+          Результат з’явиться тут.
+        </p>
+      </section>
+
+      <section class="stats">
+        <div class="stat">
+          <div class="stat__label">Конвертацій</div>
+          <div class="stat__value" data-stat="count">0</div>
+        </div>
+        <div class="stat">
+          <div class="stat__label">Унікальних</div>
+          <div class="stat__value" data-stat="unique">0</div>
+        </div>
+        <div class="stat">
+          <div class="stat__label">Мін.</div>
+          <div class="stat__value" data-stat="min">0</div>
+        </div>
+        <div class="stat">
+          <div class="stat__label">Макс.</div>
+          <div class="stat__value" data-stat="max">0</div>
+        </div>
+        <div class="stat">
+          <div class="stat__label">Середнє</div>
+          <div class="stat__value" data-stat="average">0</div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 class="card__title">Історія</h2>
+        <ul class="log js-history"></ul>
+      </section>
+
+      <section class="card">
+        <h2 class="card__title">Цікавий факт</h2>
+        <p class="result js-fact" aria-live="polite">
+          Модуль із фактом вантажиться ліниво через <code>import()</code>.
+        </p>
+        <button class="button js-fact-button" type="button">
+          Показати факт
+        </button>
+      </section>
+    </div>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>
