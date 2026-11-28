@@ -114,7 +114,6 @@ body {
 .stat__label {
   font-size: 0.85rem;
   color: #5b6075;
-  text-transform: uppercase;
   letter-spacing: 0.05em;
 }
 
@@ -126,7 +125,7 @@ body {
 }
 
 .result {
-  margin: 0;
+  margin: 12px 0 0;
   font-size: 1.1rem;
 
   strong {
